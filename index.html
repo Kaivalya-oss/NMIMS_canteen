@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NMIMS MENU</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container"><header class="header"><h1>NMIMS CANTEEN MENU</h1>
+<p>Don't Wait in that queue !!!</p></header>
+
+<div id="menu-container">
+</div>
+<div class="summary-area">
+<div class="total-display">Total Order: <span id="total-amount" class="total-amount-value">₹0.00</span></div>
+<button id="order-button" class="order-button" onclick="handleOrder()">Place Order</button></div>
+
+<div id="order-modal" class="modal-overlay is-hidden">
+<div class="modal-content">
+<h3 id="modal-title">Order Placed!</h3>
+<p id="modal-message">Thank you for your order! Your total is <span id="modal-total" style="font-weight:700;color:var(--primary-blue);">₹0.00</span>. We will begin preparing your meal shortly.</p>
+<button class="modal-close-btn" onclick="closeModal()">Close</button></div></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
